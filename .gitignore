@@ -1,0 +1,31 @@
+# Real work data never belongs in this public repository.
+# Only generic tools and clearly-labelled synthetic demo data are published.
+
+# Spreadsheets, reports and measurement exports
+*.xls
+*.xlsx
+*.xlsm
+*.ods
+*.ppt
+*.pptx
+*.pdf
+*.docx
+
+# Raw data exports (synthetic examples live under examples/ and are named demo_*)
+*.csv
+!examples/demo_*.csv
+*.tsv
+*.json
+!examples/demo_*.json
+
+# Local / private working folders
+private/
+local/
+data/
+inputs/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
